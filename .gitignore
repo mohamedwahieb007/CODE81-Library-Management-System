@@ -1,0 +1,35 @@
+## Build outputs
+bin/
+obj/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstash
+
+## Rider
+.idea/
+
+## Secrets and local configuration — NEVER commit these
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+## Logs
+Logs/
+*.log
+
+## Test results and coverage
+TestResults/
+*.coverage
+coverage.cobertura.xml
+
+## NuGet
+*.nupkg
+.nuget/packages/
+
+## OS artefacts
+.DS_Store
+Thumbs.db
