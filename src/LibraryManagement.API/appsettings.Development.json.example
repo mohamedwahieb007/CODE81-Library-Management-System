@@ -1,0 +1,22 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=localhost;Database=LibraryManagementDb;Trusted_Connection=True;TrustServerCertificate=True;"
+  },
+  "Jwt": {
+    "Issuer": "LibraryManagement.API",
+    "Audience": "LibraryManagement.Client",
+    "Key": "REPLACE_WITH_A_LONG_RANDOM_SECRET_AT_LEAST_32_CHARS",
+    "ExpirationMinutes": "60"
+  },
+  "Seed": {
+    "AdminEmail": "admin@library.local",
+    "AdminFullName": "System Administrator",
+    "AdminPassword": "Admin@12345",
+    "LibrarianEmail": "librarian@library.local",
+    "LibrarianFullName": "Library Librarian",
+    "LibrarianPassword": "Librarian@12345",
+    "StaffEmail": "staff@library.local",
+    "StaffFullName": "Library Staff",
+    "StaffPassword": "Staff@12345"
+  }
+}
