@@ -1,4 +1,4 @@
-# CODE81 Library Management System
+# Library Management System
 
 A .NET 8 REST API for managing library catalog data, members, borrowing transactions, and system users with role-based access control.
 
